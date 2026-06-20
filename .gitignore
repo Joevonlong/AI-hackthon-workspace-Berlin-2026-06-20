@@ -1,0 +1,5 @@
+# Subproject managed separately
+heimwende-energy-advisor/
+
+# macOS
+.DS_Store
